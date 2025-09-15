@@ -1,80 +1,237 @@
-# Git Commands
+# Git & GitHub
 
-## **Step 1: Initialize git repository**
+# 📚 Ultimate Git & GitHub Guide for DevOps Engineers
 
-```
-git init
-git add .
-git config user.name "ahsaanuddin"
-git config user.email "ahsaanuddin18@gmail.com"
-```
+## 📌 Table of Contents
 
-```groovy
-git init
-git add .
-git config [user.name](http://user.name/) "anupd"
-git config user.email "[anupdhond@nakshatrasystems.com](mailto:anupdhond@nakshatrasystems.com)"
-```
+1. [Introduction](https://www.notion.so/Git-GitHub-24bf1deca66580e3a296dd552c0c1cad?pvs=21)
+2. [Why Git & GitHub are Important for DevOps](https://www.notion.so/Git-GitHub-24bf1deca66580e3a296dd552c0c1cad?pvs=21)
+3. [Basic Git Concepts](https://www.notion.so/Git-GitHub-24bf1deca66580e3a296dd552c0c1cad?pvs=21)
+4. [Git Installation & Setup](https://www.notion.so/Git-GitHub-24bf1deca66580e3a296dd552c0c1cad?pvs=21)
+5. [Basic Git Commands](https://www.notion.so/Git-GitHub-24bf1deca66580e3a296dd552c0c1cad?pvs=21)
+6. [Branching & Merging](https://www.notion.so/Git-GitHub-24bf1deca66580e3a296dd552c0c1cad?pvs=21)
+7. [Working with GitHub](https://www.notion.so/Git-GitHub-24bf1deca66580e3a296dd552c0c1cad?pvs=21)
+8. [Git in Real DevOps Projects](https://www.notion.so/Git-GitHub-24bf1deca66580e3a296dd552c0c1cad?pvs=21)
+9. [Advanced Git Commands](https://www.notion.so/Git-GitHub-24bf1deca66580e3a296dd552c0c1cad?pvs=21)
+10. [Best Practices for DevOps Engineers](https://www.notion.so/Git-GitHub-24bf1deca66580e3a296dd552c0c1cad?pvs=21)
+11. [References](https://www.notion.so/Git-GitHub-24bf1deca66580e3a296dd552c0c1cad?pvs=21)
 
-## Git Commands:
+---
+
+## 📖 Introduction
+
+**Git** is a distributed version control system used to track changes in source code during software development.
+
+**GitHub** is a cloud-based hosting service for Git repositories, enabling collaboration, code review, and CI/CD integrations.
+
+---
+
+## 💡 Why Git & GitHub are Important for DevOps
+
+In DevOps, Git and GitHub are critical because:
+
+- **Source Control** – Track and manage code changes.
+- **Collaboration** – Multiple engineers can work together on the same codebase.
+- **CI/CD Integration** – Trigger automated pipelines on code push.
+- **Infrastructure as Code (IaC)** – Store Terraform, Ansible, Kubernetes manifests.
+- **Audit & Rollback** – View history and revert changes when needed.
+
+---
+
+## 🧠 Basic Git Concepts
+
+- **Repository (Repo)** – A directory containing your project files and history.
+- **Commit** – A snapshot of your changes.
+- **Branch** – A parallel version of your project.
+- **Merge** – Combining changes from different branches.
+- **Clone** – Copying a repository to your local machine.
+- **Push/Pull** – Sending or receiving changes from a remote repository.
+- **HEAD** – Pointer to the current commit.
+
+---
+
+## 💻 Git Installation & Setup
+
+### Install Git
 
 ```bash
-git add .
-git commit -m "Updated"
-git push origin main
+# Ubuntu/Debian
+sudo apt update
+sudo apt install git -y
+
+# CentOS/RHEL
+sudo yum install git -y
+
+# macOS (Homebrew)
+brew install git
+
+# Windows
+# Download installer from <https://git-scm.com/downloads>
 ```
 
-## **Step 2: Connect to Gitea Repository**
+### Configure Git (One-Time Setup)
 
-1. Add your Gitea repository as remote origin
+```bash
 
-```groovy
-git remote add origin http://git.nakshatrasystems.com:5000/Nakshatra-Systems/main.git
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+
+# Check config
+git config --list
 ```
 
-2. First, pull any existing code (if repository already exists)
+---
 
-```groovy
+## 📜 Basic Git Commands
 
-git pull origin main || echo "Repository is empty, starting fresh"
+### Create a New Repository
+
+```bash
+mkdir myproject
+cd myproject
+git init
 ```
 
-3. Stage all your files
+### Clone an Existing Repository
 
-```groovy
-git add .
+```bash
+git clone https://github.com/user/repo.git
 ```
 
-4. Commit the files
+### Stage & Commit Changes
 
-```groovy
-git commit -m "Initial commit: Adding .build files and build system files"
+```bash
+git add file.txt             # Stage a file
+git add .                    # Stage all changes
+git commit -m "Commit message"
 ```
 
-5. Push to Gitea
+### View Status & History
 
+```bash
+git status                   # Show current changes
+git log                      # Show commit history
+git log --oneline --graph    # Pretty commit graph
 ```
+
+### Push & Pull Changes
+
+```bash
+git push origin main         # Push local commits to remote
+git pull origin main         # Fetch & merge latest changes
+```
+
+---
+
+## 🌿 Branching & Merging
+
+### Create & Switch Branches
+
+```bash
+git branch feature/login     # Create branch
+git checkout feature/login   # Switch to branch
+git checkout -b bugfix/ui    # Create & switch
+```
+
+### Merge Branches
+
+```bash
+git checkout main
+git merge feature/login
+```
+
+### Delete Branches
+
+```bash
+git branch -d feature/login        # Delete local branch
+git push origin --delete feature/login  # Delete remote branch
+```
+
+---
+
+## ☁ Working with GitHub
+
+### Create a Repository on GitHub
+
+1. Go to [GitHub](https://github.com/)
+2. Click **New Repository**
+3. Name your repo, choose **Public/Private**, click **Create**
+
+### Link Local Repo to GitHub
+
+```bash
+git remote add origin https://github.com/user/repo.git
+git branch -M main
 git push -u origin main
 ```
 
-**If you get permission errors**, use the SSH URL instead:
+### Fork & Pull Request Workflow
 
+1. **Fork** the repo to your account.
+2. Clone your fork locally.
+3. Make changes and push to your fork.
+4. Create a **Pull Request** to the original repo.
+
+---
+
+## 🛠 Git in Real DevOps Projects
+
+- **Store Terraform code** – version-controlled infrastructure.
+- **Store Kubernetes manifests** – GitOps workflows.
+- **Automated pipelines** – GitHub Actions/Jenkins triggers on push.
+- **Secrets management** – Store encrypted credentials with GitHub Actions.
+
+---
+
+## 🚀 Advanced Git Commands
+
+### Undo & Revert Changes
+
+```bash
+git restore file.txt              # Undo unstaged changes
+git reset --hard HEAD~1           # Remove last commit
+git revert <commit-id>            # Create a commit that undoes changes
 ```
-git remote set-url origin git@git.nakshatrasystems.com:Nakshatra-Systems/main.git
-git push -u origin main
+
+### Stash Changes
+
+```bash
+git stash                         # Save uncommitted changes
+git stash pop                     # Reapply stashed changes
 ```
 
-# 1. Force push (overwrite remote) - USE CAREFULLY
+### Rebase
 
-```groovy
-git push -f origin main
+```bash
+git checkout feature/login
+git rebase main                   # Apply commits on top of main
 ```
 
-# OR
+---
 
-# 2. Pull and merge changes first (RECOMMENDED)
+## 📏 Best Practices for DevOps Engineers
 
-```groovy
-git pull origin main --rebase
-git push origin main
+- Always **create feature branches** instead of committing to `main`.
+- Write **meaningful commit messages**.
+- **Pull before pushing** to avoid conflicts.
+- Use `.gitignore` to avoid committing sensitive or unnecessary files.
+- Tag releases for deployments:
+
+```bash
+git tag -a v1.0 -m "Release 1.0"
+git push origin v1.0
 ```
+
+- Use **Signed Commits** for better security:
+
+```bash
+git commit -S -m "Signed commit"
+```
+
+---
+
+## 📚 References
+
+- [Git Official Docs](https://git-scm.com/doc)
+- [GitHub Docs](https://docs.github.com/)
+- [Pro Git Book](https://git-scm.com/book/en/v2)
