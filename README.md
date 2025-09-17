@@ -4,17 +4,17 @@
 
 ## 📌 Table of Contents
 
-1. [Introduction](https://www.notion.so/Git-GitHub-24bf1deca66580e3a296dd552c0c1cad?pvs=21)
-2. [Why Git & GitHub are Important for DevOps](https://www.notion.so/Git-GitHub-24bf1deca66580e3a296dd552c0c1cad?pvs=21)
-3. [Basic Git Concepts](https://www.notion.so/Git-GitHub-24bf1deca66580e3a296dd552c0c1cad?pvs=21)
-4. [Git Installation & Setup](https://www.notion.so/Git-GitHub-24bf1deca66580e3a296dd552c0c1cad?pvs=21)
-5. [Basic Git Commands](https://www.notion.so/Git-GitHub-24bf1deca66580e3a296dd552c0c1cad?pvs=21)
-6. [Branching & Merging](https://www.notion.so/Git-GitHub-24bf1deca66580e3a296dd552c0c1cad?pvs=21)
-7. [Working with GitHub](https://www.notion.so/Git-GitHub-24bf1deca66580e3a296dd552c0c1cad?pvs=21)
-8. [Git in Real DevOps Projects](https://www.notion.so/Git-GitHub-24bf1deca66580e3a296dd552c0c1cad?pvs=21)
-9. [Advanced Git Commands](https://www.notion.so/Git-GitHub-24bf1deca66580e3a296dd552c0c1cad?pvs=21)
-10. [Best Practices for DevOps Engineers](https://www.notion.so/Git-GitHub-24bf1deca66580e3a296dd552c0c1cad?pvs=21)
-11. [References](https://www.notion.so/Git-GitHub-24bf1deca66580e3a296dd552c0c1cad?pvs=21)
+1. [Introduction](https://github.com/ahsaan-uddin/Git-Github/tree/main?tab=readme-ov-file#-introduction)
+2. [Why Git & GitHub are Important for DevOps](https://github.com/ahsaan-uddin/Git-Github/tree/main?tab=readme-ov-file#-why-git--github-are-important-for-devops)
+3. [Basic Git Concepts](https://github.com/ahsaan-uddin/Git-Github/tree/main?tab=readme-ov-file#-basic-git-concepts)
+4. [Git Installation & Setup](https://github.com/ahsaan-uddin/Git-Github/tree/main?tab=readme-ov-file#-git-installation--setup)
+5. [Basic Git Commands](https://github.com/ahsaan-uddin/Git-Github/tree/main?tab=readme-ov-file#-basic-git-commands)
+6. [Branching & Merging](https://github.com/ahsaan-uddin/Git-Github/tree/main?tab=readme-ov-file#-branching--merging)
+7. [Working with GitHub](https://github.com/ahsaan-uddin/Git-Github/tree/main?tab=readme-ov-file#-working-with-github)
+8. [Git in Real DevOps Projects](https://github.com/ahsaan-uddin/Git-Github/tree/main?tab=readme-ov-file#-git-in-real-devops-projects)
+9. [Advanced Git Commands](https://github.com/ahsaan-uddin/Git-Github/tree/main?tab=readme-ov-file#-advanced-git-commands)
+10. [Best Practices for DevOps Engineers](https://github.com/ahsaan-uddin/Git-Github/tree/main?tab=readme-ov-file#-best-practices-for-devops-engineers)
+11. [References](https://github.com/ahsaan-uddin/Git-Github/tree/main?tab=readme-ov-file#-references)
 
 ---
 
